@@ -1,0 +1,52 @@
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+Start time: 22:56:44 on Dec 21,2026
+vlog -work build/sim/lib/opt_core "+incdir+tb" "+incdir+rtl/generated/optimized/rom" "+incdir+rtl/generated/optimized" rtl/optimized/diff_score.v rtl/optimized/decide3.v rtl/optimized/iris_svm_diff.v tb/optimized/tb_iris_svm_diff.v 
+** Note: (vlog-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+-- Compiling module diff_score
+** Warning: ** while parsing file included at rtl/optimized/diff_score.v(27)
+** at rtl/generated/optimized/coef_diff.vh(12): (vlog-13562) Size of the signed numeric literal '183' is bigger than the specified number of bits '9'. 
+** Warning: ** while parsing file included at rtl/optimized/diff_score.v(27)
+** at rtl/generated/optimized/coef_diff.vh(13): (vlog-13562) Size of the signed numeric literal '166' is bigger than the specified number of bits '9'. 
+** Warning: ** while parsing file included at rtl/optimized/diff_score.v(27)
+** at rtl/generated/optimized/coef_diff.vh(18): (vlog-13562) Size of the signed numeric literal '1e0' is bigger than the specified number of bits '9'. 
+** Warning: ** while parsing file included at rtl/optimized/diff_score.v(27)
+** at rtl/generated/optimized/coef_diff.vh(19): (vlog-13562) Size of the signed numeric literal '1c2' is bigger than the specified number of bits '9'. 
+-- Compiling module decide3
+-- Compiling module iris_svm_diff
+-- Compiling module tb_iris_svm_diff
+
+Top level modules:
+	tb_iris_svm_diff
+End time: 22:56:45 on Dec 21,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 4
+Reading pref.tcl
+
+# 2025.2
+
+# ** Note: (vsim-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -lib build/sim/lib/opt_core tb_iris_svm_diff -do "run -all; quit -f" 
+# Start time: 22:56:45 on Dec 21,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_iris_svm_diff(fast)
+# run -all
+# vectors 5809, sent 5811, gap cycles 4330
+# PASS: tb_iris_svm_diff 23251 checks, 0 errors
+# ** Note: $finish    : tb/optimized/tb_iris_svm_diff.v(119)
+#    Time: 203551 ns  Iteration: 0  Instance: /tb_iris_svm_diff
+# End time: 22:56:47 on Dec 21,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

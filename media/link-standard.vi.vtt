@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+Video nguồn: đo đường truyền bản chuẩn, không phải optimized 1.5 Mbaud.
+
+2
+00:00:08.000 --> 00:00:16.000
+So gửi từng yêu cầu với gửi nhiều yêu cầu. RTT và thông lượng là hai chỉ số khác nhau.
+
+3
+00:00:16.000 --> 00:00:23.470
+Ghi baud, độ dài khung, số mẫu và cách gửi cùng kết quả để người khác đo lại được.

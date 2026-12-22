@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.000
+Video archive trước khi sửa SW3 từ W15 sang C2. Chỉ dùng để học quy trình nạp.
+
+2
+00:00:05.000 --> 00:00:11.000
+Công cụ nạp làm việc qua USB-Blaster/JTAG. Khi làm lại, chọn đúng chip và file .sof hiện tại.
+
+3
+00:00:11.000 --> 00:00:15.800
+Kiểm tra log kết thúc và hash .sof. Không dùng checksum trong clip cũ để xác nhận bản pin cuối.

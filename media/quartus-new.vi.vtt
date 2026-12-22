@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:18.000
+Project iris_parallel đã được tạo bởi script của repo. Kiểm tra đúng chip Cyclone IV GX EP4CGX150DF31C7.
+
+2
+00:00:18.000 --> 00:00:29.000
+Trong Project Navigator, chọn Files để xem các module Verilog và đường dẫn nguồn.
+
+3
+00:00:29.000 --> 00:00:38.000
+Mở iris_svm_parallel.v. Liên hệ cổng valid/ready, bốn x và ba score với sơ đồ đã học.
+
+4
+00:00:38.000 --> 00:00:55.000
+Processing > Start Compilation. Theo dõi Analysis & Synthesis, Fitter, Assembler và Timing Analysis.
+
+5
+00:00:55.000 --> 00:01:18.000
+Trong lúc biên dịch, số tài nguyên có thể thay đổi theo bước. Chờ toàn flow kết thúc trước khi kết luận.
+
+6
+00:01:18.000 --> 00:01:50.000
+Flow Summary: Successful. Build mới có 2193 LE, 847 registers; log báo 0 errors, 6 warnings. Đây là compile, chưa nạp board.

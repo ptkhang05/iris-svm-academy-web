@@ -1,0 +1,281 @@
+{
+  "sourceCommit": "e7f7f956ce1763e2ac330a307f2bbeee6f584cea",
+  "math": {
+    "vectors": 750,
+    "assertions": 3283,
+    "standardCorrectAll": 142,
+    "optimizedCorrectAll": 147
+  },
+  "curriculum": {
+    "lessons": 18,
+    "sourceLinksChecked": 57
+  },
+  "limitations": [
+    "Browser model is JavaScript, not RTL simulation.",
+    "No new physical-board measurements during website authoring.",
+    "Prior board evidence and clips are explicitly attributed."
+  ],
+  "media": {
+    "videos": 9,
+    "captions": 9
+  },
+  "generatedAt": "2026-12-21",
+  "rtl": {
+    "tool": "Questa Starter 2025.2",
+    "tests": [
+      {
+        "test": "argmax3",
+        "checks": 11059,
+        "errors": 0
+      },
+      {
+        "test": "core_parallel_q4_12",
+        "checks": 2245,
+        "errors": 0
+      },
+      {
+        "test": "core_shared_q4_12",
+        "checks": 2249,
+        "errors": 0
+      },
+      {
+        "test": "uart_rx",
+        "checks": 73,
+        "errors": 0
+      },
+      {
+        "test": "frame_parser",
+        "checks": 97,
+        "errors": 0
+      },
+      {
+        "test": "opt_core",
+        "checks": 23251,
+        "errors": 0
+      },
+      {
+        "test": "opt_shared_core",
+        "checks": 26154,
+        "errors": 0
+      }
+    ],
+    "checks": 65128,
+    "allPassed": true,
+    "execution": "Sequential. Initial license-contention NO_VERDICT cases were rerun individually and passed."
+  },
+  "newQuartusBuild": {
+    "tool": "Quartus Lite 25.1std.0 Build 1129",
+    "project": "iris_parallel",
+    "status": "Successful",
+    "LE": 2193,
+    "registers": 847,
+    "pins": 55,
+    "memoryBits": 11008,
+    "errors": 0,
+    "warnings": 6,
+    "setupSlackNs": 7.678,
+    "holdSlackNs": 0.174,
+    "physicalBoardProgrammed": false
+  },
+  "browser": {
+    "tool": "CUA / Edge",
+    "viewports": [
+      320,
+      768,
+      1024,
+      1440
+    ],
+    "representativeRoutes": [
+      "home",
+      "board",
+      "lab/predict",
+      "bai/so-co-dinh"
+    ],
+    "horizontalOverflow": false,
+    "functional": [
+      "ROM classification",
+      "4 configs BIST all/test and latency",
+      "Injected BIST mismatch E029",
+      "UART checksum reject and recover",
+      "Quiz correct answer and completion",
+      "Notes persisted after reload",
+      "SVM/LDA comparison on sample 56",
+      "Q format saturation",
+      "Difference ties"
+    ],
+    "consoleErrorsObserved": []
+  },
+  "mediaValidation": [
+    {
+      "file": "board-demo-from-slides.mp4",
+      "seconds": 62.041666666666664,
+      "width": 1280,
+      "height": 720,
+      "bytes": 6546983
+    },
+    {
+      "file": "python-training-new.mp4",
+      "seconds": 65.0,
+      "width": 1312,
+      "height": 900,
+      "bytes": 358249
+    },
+    {
+      "file": "quartus-walkthrough-new.mp4",
+      "seconds": 110.0,
+      "width": 1920,
+      "height": 1110,
+      "bytes": 1937121
+    },
+    {
+      "file": "questa-walkthrough-new.mp4",
+      "seconds": 85.0,
+      "width": 1920,
+      "height": 1200,
+      "bytes": 3254304
+    },
+    {
+      "file": "v01_sim_waveform_parallel.mp4",
+      "seconds": 31.0,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 1386379
+    },
+    {
+      "file": "v01_sim_waveform_shared.mp4",
+      "seconds": 31.066666666666666,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 1378309
+    },
+    {
+      "file": "v02_program_parallel.mp4",
+      "seconds": 15.8,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 100337
+    },
+    {
+      "file": "v03_measure_parallel.mp4",
+      "seconds": 22.866666666666667,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 352969
+    },
+    {
+      "file": "v04_program_shared.mp4",
+      "seconds": 15.8,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 99235
+    },
+    {
+      "file": "v05_measure_shared.mp4",
+      "seconds": 23.4,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 351473
+    },
+    {
+      "file": "v06_link_parallel.mp4",
+      "seconds": 23.466666666666665,
+      "width": 2560,
+      "height": 1600,
+      "bytes": 300161
+    }
+  ],
+  "sourceDocuments": {
+    "report": "Downloaded from user SharePoint URL, DOCX parsed",
+    "slides": "Downloaded from user SharePoint URL, all 28 slides parsed; embedded board clip extracted"
+  },
+  "board3D": {
+    "renderer": "Three.js 0.188.0, local vendored modules, MIT",
+    "reference": "Supplied DE2i-150 manual, front/back figures 1-1 and 1-2",
+    "reconstruction": "Procedural educational reconstruction; component sizes, heights, traces and underside are approximate. Not manufacturing CAD.",
+    "geometryTests": {
+      "controls": 22,
+      "switches": 18,
+      "keys": 4,
+      "sevenSegmentDisplays": 8,
+      "raycastCases": 44,
+      "backsideOcclusionCases": 4,
+      "geometryAndMaterialDisposals": 333,
+      "result": "passed"
+    },
+    "browser": {
+      "tool": "CUA / Edge",
+      "responsiveViewportWidths": [
+        320,
+        390
+      ],
+      "directModelActions": [
+        "KEY1 ROM classification C-0",
+        "SW4 toggle to BIST",
+        "KEY1 BIST P142",
+        "drag starting on SW4 rotates without toggle"
+      ],
+      "otherActions": [
+        "zoom plus 120%",
+        "auto rotation and preset stop",
+        "back preset",
+        "Home keyboard reset",
+        "fullscreen expanded fallback and Escape exit",
+        "keyboard ROM/reset and BIST P027",
+        "unused SW17 and KEY3",
+        "route leave and remount"
+      ],
+      "horizontalOverflowObserved": false,
+      "consoleErrorsObserved": [],
+      "touchDeviceTested": false
+    },
+    "regression": {
+      "vectors": 750,
+      "assertions": 3283,
+      "result": "passed"
+    },
+    "hardwareProgrammedForThisUpdate": false
+  },
+  "guidedBoardPractice": {
+    "lessons": 3,
+    "steps": 22,
+    "baseConfiguration": "SVM standard Parallel",
+    "sourceMapping": "reference-repo/rtl/standard/de2i150_top.v, LED/HEX assignments and mode selection",
+    "unitTests": {
+      "command": "node verify-board-guide.mjs",
+      "assertions": 39,
+      "result": "passed"
+    },
+    "browser": {
+      "tool": "CUA / in-app Chromium",
+      "completedLessons": [
+        "ROM: C-0, C-1, reset",
+        "BIST: P027, L-03, injected E026",
+        "UART: bad checksum LEDG7, valid retry C-0"
+      ],
+      "checks": [
+        "Next blocked until correct state",
+        "Pending BIST blocks Next",
+        "Wrong quiz answer blocked",
+        "Wrong switch position invalidates completion",
+        "Unrelated SW17 cannot complete step",
+        "Keyboard Space alternative",
+        "Image selector locked during guided session and unlocked on exit",
+        "Exit clears guide highlight",
+        "Route remount without console errors",
+        "3D target outline and label visually inspected",
+        "Fullscreen with side panel"
+      ],
+      "responsiveWidths": [
+        320,
+        768,
+        1024,
+        1440
+      ],
+      "horizontalOverflowObserved": false,
+      "consoleErrorsObserved": [],
+      "newDirectCanvasClickTested": false,
+      "note": "Guided flows tested through accessible equivalent controls sharing the board handlers. Direct 3D picking retains the previously tested handler path; geometry raycast tests passed again."
+    },
+    "hardwareProgrammedForThisUpdate": false
+  }
+}

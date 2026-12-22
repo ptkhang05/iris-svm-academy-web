@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.000
+Clip nguồn của nhóm: mô phỏng phần mềm, không phải phép đo điện trên FPGA.
+
+2
+00:00:09.000 --> 00:00:19.000
+Quan sát đường đi dữ liệu từ yêu cầu đến core; giữ các tín hiệu valid, ready và kết quả.
+
+3
+00:00:19.000 --> 00:00:31.000
+Khoảng waveform đã được phóng to. Khi làm lại, xác định cạnh nhận mẫu và đối chiếu latency theo testbench.

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.000
+Công cụ Python bổ sung của Iris Lab. Chạy với --repo trỏ đến mã nguồn khóa của bài học.
+
+2
+00:00:12.000 --> 00:00:22.000
+Bấm 1. Đọc dữ liệu. Kiểm tra 150 mẫu, bốn đặc trưng và train/test 120/30 không trùng nhau.
+
+3
+00:00:22.000 --> 00:00:34.000
+Bấm 2. Train SVM + fold. Scaler chỉ học từ train; LinearSVC dùng C=1 và seed 42.
+
+4
+00:00:34.000 --> 00:00:49.000
+Đọc kết quả từng định dạng: hệ số khớp 15/15, test 27/30, toàn bộ 142/150.
+
+5
+00:00:49.000 --> 00:01:05.000
+PASS 45/45 hệ số lượng tử. File JSON nằm trong iris_lab_outputs; đây là kiểm tra mô hình, không phải đo board.

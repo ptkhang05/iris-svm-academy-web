@@ -1,0 +1,49 @@
+Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+Start time: 22:18:24 on Dec 21,2026
+vlog -work build/sim/lib/core_shared_q4_12 "+incdir+tb" "+incdir+rtl/generated/standard/q4_12" "+incdir+rtl/generated/standard/rom" rtl/standard/mul_unit.v rtl/standard/adder_tree4.v rtl/standard/argmax3.v rtl/standard/coef_rom.v rtl/standard/class_score.v rtl/standard/controller.v rtl/standard/iris_svm_parallel.v rtl/standard/iris_svm_shared.v tb/standard/tb_iris_core.v 
+** Note: (vlog-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+-- Compiling module mul_unit
+-- Compiling module adder_tree4
+-- Compiling module argmax3
+-- Compiling module coef_rom
+-- Compiling module class_score
+-- Compiling module controller
+-- Compiling module iris_svm_parallel
+-- Compiling module iris_svm_shared
+-- Compiling module tb_iris_core
+
+Top level modules:
+	tb_iris_core
+End time: 22:18:24 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading pref.tcl
+
+# 2025.2
+
+# ** Note: (vsim-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -lib build/sim/lib/core_shared_q4_12 "+VEC=tb/vectors/standard/vectors_q4_12.mem" tb_iris_core -do "run -all; quit -f" -GDATA_W=16 -GEXP_LAT=6 -GOVERLAP=1 -GEXP_II=3 -GARCH=1 
+# Start time: 22:18:26 on Dec 21,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_iris_core(fast)
+# run -all
+# INFO: ARCH=1 OVERLAP=1 DATA_W=16 outputs=559 latency=6 II=3
+# PASS: tb_iris_core 2249 checks, 0 errors
+# ** Note: $finish    : tb/standard/tb_iris_core.v(222)
+#    Time: 35740 ns  Iteration: 1  Instance: /tb_iris_core
+# End time: 22:18:30 on Dec 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0

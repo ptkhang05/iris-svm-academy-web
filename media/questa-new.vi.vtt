@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:15.000
+Transcript chứa lệnh biên dịch và kết quả test. Trước tiên đặt thư mục làm việc ở gốc repo.
+
+2
+00:00:15.000 --> 00:00:30.000
+Chạy macro iris_lab_wave.do trong Transcript. Macro biên dịch nguồn, mở core Parallel và thêm tín hiệu.
+
+3
+00:00:30.000 --> 00:00:48.000
+Testbench chạy thật. Dòng PASS và INFO trong Transcript ghi 2245 checks, latency=3 và II=1.
+
+4
+00:00:48.000 --> 00:01:02.000
+Questa có thể mở cửa sổ Source ở dòng $finish. Đóng cửa sổ phụ để nhìn Wave; giữ simulator mở.
+
+5
+00:01:02.000 --> 00:01:16.000
+Wave được giới hạn quanh đầu dòng dữ liệu. Đọc clk, valid_in, ready_in, valid_out và các score có dấu.
+
+6
+00:01:16.000 --> 00:01:25.000
+Phóng to Wave và đặt con trỏ để đối chiếu tín hiệu. Kiểm tra theo quy ước lấy mẫu cạnh clock của testbench, không đo từ thời gian clip.

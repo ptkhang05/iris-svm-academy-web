@@ -1,0 +1,4 @@
+/* A simplified blue PCB, matching the board in the supplied slide. */
+.board-surface{background-color:#263b60;background-image:linear-gradient(90deg,#6b88a219 1px,transparent 1px),linear-gradient(#6b88a219 1px,transparent 1px);border-color:#1c2d4a;box-shadow:inset 0 0 0 1px #a4a58a}
+.board-surface:before,.board-surface:after{background:#172d47}.board-controls{border-top-color:#a3b6b980}.board-switch{background:#1c2941}.board-title,.board-bottom,.switch-wrap small{color:#e1e7df}.board-ram span{background:#1a2837}.decorative-hex .hex-digit{height:32px;width:22px;opacity:.6}.decorative-hex{margin-bottom:.5rem}
+.switch-wrap small{font-size:.875rem;line-height:1.35}.switch-state{font-size:.75rem}.board-key{font-size:.875rem;min-height:58px}.video-card{scroll-margin-top:95px}

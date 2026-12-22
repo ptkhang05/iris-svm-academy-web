@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.000
+Phép đo bản chuẩn đã lưu của nhóm. Cần board, cổng COM đúng và chế độ PC.
+
+2
+00:00:07.000 --> 00:00:16.000
+Phần mềm gửi dữ liệu, so nhãn với golden và nhãn thật; đây là hai phép đối chiếu khác nhau.
+
+3
+00:00:16.000 --> 00:00:22.870
+Đọc kết quả và lưu log. Số liệu ở bài baseline dẫn đến thư mục standard hiện tại trong repo.

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.000
+Video board thật trích nguyên từ slide 25. Đây là nhánh optimized dùng LDA, không phải SVM chuẩn.
+
+2
+00:00:12.000 --> 00:00:27.000
+Đối chiếu công tắc, nút KEY1 và nội dung HEX với chế độ BIST hoặc độc lập.
+
+3
+00:00:27.000 --> 00:00:42.000
+Ở bản optimized, tập test có thể hiện P030; toàn bộ 150 mẫu có kết quả P147 trong bằng chứng của nhóm.
+
+4
+00:00:42.000 --> 00:00:54.000
+Sau BIST, bật SW3 để xem latency. Chọn mẫu ROM ở SW3:1 chỉ khi trở về chế độ độc lập.
+
+5
+00:00:54.000 --> 00:01:02.040
+Thử lại logic thao tác trên bo ảo. Hoạt ảnh web không thay cho quan sát board và đo thời gian thực.
