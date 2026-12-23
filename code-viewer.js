@@ -1,6 +1,6 @@
-import {sourceFiles,sourceCommit} from './source-catalog.js?v=public-code-v6';
-import {escape} from './model.js?v=public-code-v6';
-import {source,lessons} from './course.js?v=public-code-v6';
+import {sourceFiles,sourceCommit} from './source-catalog.js?v=roadmap-v7-final';
+import {escape} from './model.js?v=roadmap-v7-final';
+import {source,lessons} from './course.js?v=roadmap-v7-final';
 export function resolveCodeFile(key){let name;try{name=decodeURIComponent(key||'');}catch{return null;}return sourceFiles.find(f=>f.path===name)||null;}
 export function renderCodeViewer(el,key=''){
  const file=resolveCodeFile(key),controller=new AbortController();let disposed=false,text='',lines=[],matches=[],current=-1;

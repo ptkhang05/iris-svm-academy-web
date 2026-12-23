@@ -367,5 +367,25 @@
     },
     "cacheProtection": "Version query on local application imports, CSS and entry module.",
     "archive": "Reading-only excerpt, not the full runnable repository."
+  },
+  "integratedLearningPath": {
+    "updatedAt": "2026-12-23T15:05:07.461330+00:00",
+    "blockCount": 9,
+    "assemblyLesson": "baseline",
+    "behavior": "Block exercises are embedded in their owning lessons, shown under the home roadmap and sidebar; assembly concludes the standard track before optimization. Legacy block links redirect to lesson activities. Existing block progress is retained.",
+    "checks": {
+      "learningAssertions": 1064,
+      "sourceAssertions": 338,
+      "sourceFilesHttpLocal": 46
+    },
+    "browserChecks": [
+      "Home and sidebar activity links",
+      "Inline score block: sample/class selection, quiz, completion, persistence",
+      "Assembly wrong choice and all eight correct choices inside lesson 12",
+      "Assembly reload and links back to owning lessons",
+      "UART valid and invalid checksum examples",
+      "HEX output activity",
+      "Legacy assembly link redirects into lesson 12"
+    ]
   }
 }

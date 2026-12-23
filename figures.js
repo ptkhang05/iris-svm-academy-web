@@ -1,5 +1,5 @@
-import {figureCatalog,figureSourceVersions} from './figure-catalog.js?v=public-code-v6';
-import {escape} from './model.js?v=public-code-v6';
+import {figureCatalog,figureSourceVersions} from './figure-catalog.js?v=roadmap-v7-final';
+import {escape} from './model.js?v=roadmap-v7-final';
 export {figureCatalog,figureSourceVersions};
 function credit(f){return f.references.map(r=>r.kind==='report'?`Báo cáo hiện tại · Hình ${r.figure}`:`Slide hiện tại · ${r.location.replace('slide ','trang ')}`).join(' · ');}
 export function sourceFigure(id){const f=figureCatalog[id];if(!f)return '';return `<figure class="source-figure"><button class="source-figure-open" data-figure="${f.id}" aria-label="Phóng to: ${escape(f.title)}"><img src="${f.src}" width="${f.width}" height="${f.height}" loading="lazy" alt="${escape(f.title+'. '+f.read)}"><span>Phóng to hình gốc</span></button><figcaption><strong>${escape(f.title)}</strong><span>${escape(credit(f))} · Giữ nguyên ảnh nguồn</span><p>${escape(f.read)}</p></figcaption></figure>`;}

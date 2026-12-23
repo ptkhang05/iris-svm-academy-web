@@ -1,4 +1,4 @@
-import {species,featureNames,colors,predict,quantize,argmax,differenceClass,requestFrame,responseFrame,hex,fmt,escape} from './model.js?v=public-code-v6';
+import {species,featureNames,colors,predict,quantize,argmax,differenceClass,requestFrame,responseFrame,hex,fmt,escape} from './model.js?v=roadmap-v7-final';
 const tabs=[['predict','Từ số đo đến nhãn'],['fixed','Số & bit'],['pipeline','Dây chuyền'],['uart','Khung UART'],['difference','Hiệu điểm'],['bottleneck','Nút thắt']];
 const frameHTML=(bytes,bad=false)=>`<div class="byte-stream" aria-label="Các byte dạng hex">${bytes.map((b,i)=>`<span class="byte ${i===0?'header-byte':''} ${bad&&i===bytes.length-1?'bad':''}">${hex(b)}</span>`).join('')}</div>`;
 const selectModel=`<label for="model-select">Mô hình / định dạng</label><select id="model-select"><optgroup label="Bản SVM chuẩn"><option value="q4_12">SVM Q4.12 · 16 bit</option><option value="q4_8">SVM Q4.8 · 12 bit</option><option value="q4_4">SVM Q4.4 · 8 bit</option></optgroup><optgroup label="Sau bản chuẩn: nhánh tối ưu"><option value="optimized">LDA optimized · x Q4.4 / w Q6.2</option></optgroup></select>`;
