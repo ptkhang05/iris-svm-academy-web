@@ -1,6 +1,6 @@
 export const repo='https://github.com/haiphonguyen/iris_svm';
 export const commit='e7f7f956ce1763e2ac330a307f2bbeee6f584cea';
-export const source=path=>`${repo}/blob/${commit}/${path}`;
+export const source=path=>`#code/${encodeURIComponent(path)}`;
 export const reportUrl='https://husteduvn-my.sharepoint.com/:w:/g/personal/khang_pt233912_sis_hust_edu_vn/cQpIqePI6M_6R6Jt3qHiSiJbEgUD31gbMFI3yT8ImJhMqSxgsw';
 export const slidesUrl='https://husteduvn-my.sharepoint.com/:p:/g/personal/khang_pt233912_sis_hust_edu_vn/cQpe12agJJrnTZyVQ-7Cr7okEgUDGOzTYX-dwpJEFR8MU1cwxA';
 export const groups=[{title:'Đặt nền cho project',subtitle:'Hiểu vấn đề trước khi viết code'},{title:'Xây bản SVM chuẩn',subtitle:'Từ mô hình Python đến mạch Verilog'},{title:'Chạy và đo bản chuẩn',subtitle:'Có bằng chứng trước khi kết luận'},{title:'Tối ưu có lý do',subtitle:'Đổi từng yếu tố, kiểm tra lại từng bước'}];

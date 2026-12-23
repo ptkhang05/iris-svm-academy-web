@@ -1,4 +1,4 @@
-import {escape} from './model.js';
+import {escape} from './model.js?v=public-code-v5';
 export const glossary={
  fpga:['FPGA','Một chip mà ta có thể cấu hình để tạo các mạch làm việc cụ thể. Trong bài này, nó là nơi nhân, cộng và chọn nhãn hoa.','Nạp mạch khác với huấn luyện: FPGA đang dùng hệ số đã học trên PC.'],
  svm:['SVM','Cách học một quy tắc phân loại từ các ví dụ có nhãn. Project dùng SVM tuyến tính: nhân từng số đo với một trọng số rồi cộng.','Ba bảng điểm cùng chấm một bông hoa; bảng điểm cao nhất quyết định nhãn.'],

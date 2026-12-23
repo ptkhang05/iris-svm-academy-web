@@ -1,5 +1,5 @@
-import {boardLessons,createGuideSession,explainBoard} from './board-lessons.js';
-import {escape} from './model.js';
+import {boardLessons,createGuideSession,explainBoard} from './board-lessons.js?v=public-code-v5';
+import {escape} from './model.js?v=public-code-v5';
 
 export function mountBoardTutor(root,hooks){
  let session=null,latest=null,bodyKey='',disposed=false;

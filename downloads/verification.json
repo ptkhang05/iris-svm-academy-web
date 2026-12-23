@@ -336,5 +336,36 @@
       "The instructional system map groups work by purpose; original diagrams show the detailed RTL connections.",
       "No user study establishes learning outcomes for all non-specialists."
     ]
+  },
+  "publicCodeViewer": {
+    "updatedAt": "2026-12-23T13:54:02.589246+00:00",
+    "cause": "Original GitHub repository is private; anonymous blob links return 404.",
+    "publicationApprovedByUser": true,
+    "scope": "Only files referenced by the course, plus the README and coefficient provider used by class_score.",
+    "fileCount": 46,
+    "bytes": 295084,
+    "sourceCommit": "e7f7f956ce1763e2ac330a307f2bbeee6f584cea",
+    "unitTests": {
+      "command": "node verify-code-viewer.mjs --http http://127.0.0.1:8765/",
+      "assertions": 338,
+      "anonymousFiles": 46,
+      "result": "passed"
+    },
+    "browser": {
+      "tool": "CUA / in-app Chromium",
+      "checks": [
+        "Module code link opens local viewer",
+        "File list and filtering",
+        "Reload direct code route",
+        "Search and match navigation",
+        "Jump to line",
+        "Wrap toggle",
+        "Source page main code button",
+        "Responsive 320/768/1024/1440"
+      ],
+      "consoleErrorsObserved": []
+    },
+    "cacheProtection": "Version query on local application imports, CSS and entry module.",
+    "archive": "Reading-only excerpt, not the full runnable repository."
   }
 }
