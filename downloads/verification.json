@@ -277,5 +277,64 @@
       "note": "Guided flows tested through accessible equivalent controls sharing the board handlers. Direct 3D picking retains the previously tested handler path; geometry raycast tests passed again."
     },
     "hardwareProgrammedForThisUpdate": false
+  },
+  "sourceDocumentsCurrent": {
+    "report": {
+      "sha256": "f67dc50599f0602d131df0f54fd75d6c0faf8c106351c121f0bc2d9675d97f51",
+      "downloadedDuringUpdate": true
+    },
+    "slides": {
+      "sha256": "1777fe0436c8169116be87702305e45307e5fb5d1936296cd706cab3e94c7c28",
+      "downloadedDuringUpdate": true,
+      "slideCount": 22
+    },
+    "boardVideoMatchesCurrentDeck": true,
+    "boardVideoCurrentSlide": 19
+  },
+  "modularLearning": {
+    "blocks": 9,
+    "assemblySlots": 8,
+    "sourceFigures": 18,
+    "beginnerPrimers": 18,
+    "unitTests": {
+      "command": "node verify-learning.mjs",
+      "assertions": 1033,
+      "sampleRoundTrips": 150,
+      "result": "passed"
+    },
+    "sourceFigureIntegrity": "All selected figures copied byte-for-byte; SHA-256 checked against the source extraction manifest.",
+    "browser": {
+      "tool": "CUA / in-app Chromium",
+      "renderedLessons": 18,
+      "responsiveWidths": [
+        320,
+        768,
+        1024,
+        1440
+      ],
+      "checks": [
+        "Incorrect block answer blocks marking understood",
+        "Correct answer and local progress after reload",
+        "Assembly rejects wrong choice, accepts 8 slots via keyboard and persists",
+        "Sample 56 shows correct golden computation but wrong species",
+        "Bad frame rejected then valid frame decoded",
+        "PC and ROM input path explanation",
+        "Injected comparison changes PASS to FAIL",
+        "Beginner reading hides technical body by default",
+        "Full reading preference persists after reload",
+        "Figure dialog opens, zooms 200%, Escape closes",
+        "Glossary search with and without accents and empty results",
+        "3D board guide still advances and current board image opens",
+        "18 current source figures in gallery"
+      ],
+      "horizontalOverflowObserved": false,
+      "consoleErrorsObserved": []
+    },
+    "limitations": [
+      "Browser exercises do not run RTL or model physical UART signals.",
+      "No new hardware measurements.",
+      "The instructional system map groups work by purpose; original diagrams show the detailed RTL connections.",
+      "No user study establishes learning outcomes for all non-specialists."
+    ]
   }
 }

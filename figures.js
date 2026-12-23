@@ -1,0 +1,16 @@
+import {figureCatalog,figureSourceVersions} from './figure-catalog.js';
+import {escape} from './model.js';
+export {figureCatalog,figureSourceVersions};
+function credit(f){return f.references.map(r=>r.kind==='report'?`Báo cáo hiện tại · Hình ${r.figure}`:`Slide hiện tại · ${r.location.replace('slide ','trang ')}`).join(' · ');}
+export function sourceFigure(id){const f=figureCatalog[id];if(!f)return '';return `<figure class="source-figure"><button class="source-figure-open" data-figure="${f.id}" aria-label="Phóng to: ${escape(f.title)}"><img src="${f.src}" width="${f.width}" height="${f.height}" loading="lazy" alt="${escape(f.title+'. '+f.read)}"><span>Phóng to hình gốc</span></button><figcaption><strong>${escape(f.title)}</strong><span>${escape(credit(f))} · Giữ nguyên ảnh nguồn</span><p>${escape(f.read)}</p></figcaption></figure>`;}
+export function mountFigureViewer(){
+ const dialog=document.createElement('dialog');dialog.className='figure-dialog';dialog.setAttribute('aria-labelledby','figure-dialog-title');document.body.append(dialog);let opener=null;
+ function close(){dialog.close();opener?.focus();}
+ function click(e){const b=e.target.closest('[data-figure]');if(!b)return;const f=figureCatalog[b.dataset.figure];if(!f)return;opener=b;
+  dialog.innerHTML=`<div class="figure-dialog-head"><h2 id="figure-dialog-title">${escape(f.title)}</h2><button id="figure-close" aria-label="Đóng hình phóng to">Đóng</button></div><div class="figure-zoom"><label for="figure-size">Phóng hình</label><input id="figure-size" type="range" min="100" max="300" step="25" value="100"><output id="figure-percent">100%</output><button id="figure-reset">Vừa khung</button></div><div class="figure-viewport"><img id="figure-full" src="${f.src}" alt="${escape(f.title)}"></div><p>${escape(f.read)}</p><p class="meta">${escape(credit(f))}. ${escape(f.references[0].caption)}</p>`;
+  dialog.querySelector('#figure-close').onclick=close;const range=dialog.querySelector('#figure-size'),update=()=>{dialog.querySelector('#figure-full').style.width=range.value+'%';dialog.querySelector('#figure-percent').textContent=range.value+'%';};range.oninput=update;dialog.querySelector('#figure-reset').onclick=()=>{range.value=100;update();};dialog.showModal();
+ }
+ document.addEventListener('click',click);dialog.addEventListener('click',e=>{if(e.target===dialog)close();});dialog.addEventListener('close',()=>opener?.isConnected&&opener.focus());
+ return ()=>{document.removeEventListener('click',click);dialog.remove();};
+}
+export function renderFigureLibrary(el){el.innerHTML=`<div class="page"><div class="page-head"><div class="eyebrow">HÌNH GỐC · CÓ HƯỚNG DẪN ĐỌC</div><h1>Nhìn hình để hiểu đường đi.</h1><p>Không cần đọc mọi chữ nhỏ một lúc. Mỗi hình có một việc cần tìm; bấm để phóng to và đối chiếu với báo cáo hoặc slide.</p><div class="row"><a class="btn primary" href="#khoi">Học từng khối trước</a><a class="btn" href="#khoi/ghep">Thử ghép cả hệ thống</a></div></div><p class="source-version-note">Ảnh trích nguyên từ bản báo cáo và bộ ${figureSourceVersions.slides.slideCount} slide đã tải lại trong lượt bổ sung này. Chú thích tiếng Việt là phần giải thích của web. Số liệu trong hình là kết quả/ước lượng của tài liệu nguồn; không phải phép đo mới.</p><div class="figure-library">${Object.keys(figureCatalog).map(sourceFigure).join('')}</div></div>`;}
