@@ -1,6 +1,6 @@
-import {predict,species,featureNames,requestFrame,responseFrame,hex,fmt,escape} from './model.js?v=public-code-v5';
-import {mountBoardTutor} from './board-tutor.js?v=public-code-v5';
-import {sourceFigure} from './figures.js?v=public-code-v5';
+import {predict,species,featureNames,requestFrame,responseFrame,hex,fmt,escape} from './model.js?v=public-code-v6';
+import {mountBoardTutor} from './board-tutor.js?v=public-code-v6';
+import {sourceFigure} from './figures.js?v=public-code-v6';
 const demo=[38,42,22,57,93,56,127,147];
 const glyphs={'0':'abcdef','1':'bc','2':'abdeg','3':'abcdg','4':'bcfg','5':'acdfg','6':'acdefg','7':'abc','8':'abcdefg','9':'abcdfg','C':'adef','E':'adefg','P':'abefg','L':'def','-':'g',' ':''};
 const polys={a:'6,3 28,3 24,7 10,7',b:'29,5 29,23 25,20 25,9',c:'29,27 29,45 25,41 25,30',d:'6,47 28,47 24,43 10,43',e:'4,27 8,30 8,41 4,45',f:'4,5 8,9 8,20 4,23',g:'6,25 10,22 24,22 28,25 24,28 10,28'};
@@ -76,6 +76,6 @@ export function renderBoard(el,data){
   onHint(hint){view3d?.setGuideTargets(hint);el.querySelectorAll('.tutor-dom-target').forEach(e=>e.classList.remove('tutor-dom-target'));if(hint?.target)el.querySelector('#'+hint.target)?.classList.add('tutor-dom-target');},
   onFocus(){view3d?.focusGuideTarget();},onStop(){draw();}
  });draw();}
- import('./board-view3d.js?v=public-code-v5').then(({mountBoard3D})=>{if(closed)return;view3d=mountBoard3D(el.querySelector('#board3d-root'),id=>el.querySelector(`#${id}`)?.click());mountTutor(view3d.tutorRoot);draw();}).catch(error=>{if(closed)return;console.error('DE2i-150 3D:',error);el.querySelector('#board3d-root').innerHTML='<div class="board3d-error"><strong>Chế độ 3D chưa mở được trên trình duyệt này.</strong><p>Bạn vẫn có thể thực hành đầy đủ qua bảng điều khiển 2D bên dưới. Thử mở lại bằng trình duyệt hỗ trợ WebGL.</p></div><aside id="tutor-fallback"></aside>';el.querySelector('#board-accessible-panel').open=true;mountTutor(el.querySelector('#tutor-fallback'));});
+ import('./board-view3d.js?v=public-code-v6').then(({mountBoard3D})=>{if(closed)return;view3d=mountBoard3D(el.querySelector('#board3d-root'),id=>el.querySelector(`#${id}`)?.click());mountTutor(view3d.tutorRoot);draw();}).catch(error=>{if(closed)return;console.error('DE2i-150 3D:',error);el.querySelector('#board3d-root').innerHTML='<div class="board3d-error"><strong>Chế độ 3D chưa mở được trên trình duyệt này.</strong><p>Bạn vẫn có thể thực hành đầy đủ qua bảng điều khiển 2D bên dưới. Thử mở lại bằng trình duyệt hỗ trợ WebGL.</p></div><aside id="tutor-fallback"></aside>';el.querySelector('#board-accessible-panel').open=true;mountTutor(el.querySelector('#tutor-fallback'));});
  return ()=>{closed=true;s.token++;clearTimeout(s.timer);tutor?.dispose();view3d?.dispose();};
 }

@@ -1,8 +1,8 @@
-import {blocks,assemblyOrder,createAssembly,decodeStandardFrame} from './blocks-content.js?v=public-code-v5';
-import {predict,requestFrame,species,featureNames,escape,hex,fmt} from './model.js?v=public-code-v5';
-import {source} from './course.js?v=public-code-v5';
-import {glossary} from './beginner.js?v=public-code-v5';
-import {sourceFigure} from './figures.js?v=public-code-v5';
+import {blocks,assemblyOrder,createAssembly,decodeStandardFrame} from './blocks-content.js?v=public-code-v6';
+import {predict,requestFrame,species,featureNames,escape,hex,fmt} from './model.js?v=public-code-v6';
+import {source} from './course.js?v=public-code-v6';
+import {glossary} from './beginner.js?v=public-code-v6';
+import {sourceFigure} from './figures.js?v=public-code-v6';
 let saved={done:[],assembly:[]},storageFailed=false;
 try{const value=typeof window==='undefined'?{}:JSON.parse(window.localStorage.getItem('iris-lab-blocks-v1')||'{}');saved.done=Array.isArray(value.done)?value.done.filter(id=>blocks.some(b=>b.id===id)):[];saved.assembly=Array.isArray(value.assembly)?value.assembly:[];}catch{storageFailed=true;}
 function persist(){try{localStorage.setItem('iris-lab-blocks-v1',JSON.stringify(saved));}catch{storageFailed=true;}}
